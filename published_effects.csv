@@ -1,0 +1,7 @@
+topic,source,design,estimate,ci_low,ci_high,metric,note,url
+ego_depletion,"Hagger et al. (2010), Psychological Bulletin",Meta-analysis of 198 published experiments,0.62,0.57,0.67,d,N = 10782,https://pubmed.ncbi.nlm.nih.gov/20565167/
+ego_depletion,"Hagger et al. (2016), Perspectives on Psychological Science",Preregistered replication in 23 labs,0.04,-0.07,0.15,d,N = 2141,https://research-portal.uu.nl/en/publications/a-multilab-preregistered-replication-of-the-ego-depletion-effect/
+ego_depletion,"Vohs et al. (2021), Psychological Science",Preregistered replication in 36 labs,0.06,-0.02,0.14,d,N = 3531,https://pubmed.ncbi.nlm.nih.gov/34520296/
+routines,"Rupprecht, Tran & Gröpel (2021), Int. Review of Sport and Exercise Psychology",Meta-analysis: experiments without pressure,0.64,0.45,0.83,g,,https://doi.org/10.1080/1750984X.2021.1944271
+routines,"Rupprecht, Tran & Gröpel (2021), Int. Review of Sport and Exercise Psychology",Meta-analysis: experiments under pressure,0.70,0.24,1.16,g,k = 19,https://doi.org/10.1080/1750984X.2021.1944271
+feedback,"Kluger & DeNisi (1996), Psychological Bulletin",Meta-analysis of 607 effect sizes,0.41,,,d,over 38% of effects negative,https://cris.huji.ac.il/en/publications/the-effects-of-feedback-interventions-on-performance-a-historical/
